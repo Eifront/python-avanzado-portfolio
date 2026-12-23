@@ -1,0 +1,25 @@
+Show Id,Title,Description,Director,Genres,Cast,Production Country,Rating,Imdb Score,Content Type
+s1,Harbor of Static,A radio operator hears distress calls from a ship that sank decades ago.,Mara Quill,"Thrillers, Sci-Fi & Fantasy","Nell Farrow, Dario Voss, Imogen Pike",United States,TV-MA,7.8/10,Movie
+s2,The Lantern Protocol,A detective hunts a hacker who switches off entire cities during storms.,Mara Quill,"Thrillers, Crime Movies","Dario Voss, Lena Okoro",United States,R,7.1/10,Movie
+s3,Signal Below,Divers repairing an undersea cable discover a voice transmitting from the deep.,Mara Quill,"Sci-Fi & Fantasy, Thrillers","Nell Farrow, Tomas Reyk",Canada,TV-14,7.4/10,Movie
+s4,Cold Orbit,Stranded astronauts must repair a dying space station before their oxygen runs out.,Theo Lindqvist,"Sci-Fi & Fantasy, Dramas","Imogen Pike, Sven Aldous",Sweden,TV-14,7.9/10,Movie
+s5,Red Dust Colony,Settlers on Mars uncover a conspiracy that threatens their fragile colony.,Theo Lindqvist,"TV Sci-Fi & Fantasy, TV Dramas","Sven Aldous, Maya Trent","Sweden, United States",TV-MA,8.1/10,TV Show
+s6,The Last Cartographer,An explorer maps a planet whose coastlines change every night.,Theo Lindqvist,"Sci-Fi & Fantasy, Action & Adventure","Maya Trent, Tomas Reyk",United Kingdom,PG-13,6.9/10,Movie
+s7,Orbiting Home,A retired astronaut trains her granddaughter for one last space mission.,Theo Lindqvist,"Dramas, Sci-Fi & Fantasy","Imogen Pike, Clara Dunmore",United Kingdom,PG,7.2/10,Movie
+s8,Spice and Thunder,Two rival chefs must share one kitchen during a chaotic wedding season.,Priya Vantage,"Comedies, Romantic Movies","Arjun Sethi, Kavya Lal",India,TV-PG,6.8/10,Movie
+s9,Monsoon Letters,A postman delivers love letters lost for thirty years.,Priya Vantage,"Dramas, Romantic Movies","Kavya Lal, Rohan Deshpal",India,TV-PG,7.6/10,Movie
+s10,The Wedding Detour,A bride and a taxi driver cross the country to reach the wedding on time.,Priya Vantage,"Comedies, Romantic Movies","Arjun Sethi, Kavya Lal",India,TV-14,6.5/10,Movie
+s11,Kitchen of Kings,Chefs from royal families compete in historical cooking challenges.,Priya Vantage,"Reality TV, International TV Shows",Rohan Deshpal,India,TV-G,7.0/10,TV Show
+s12,Frost and Bone,A quiet village detective investigates murders during an endless winter.,Oskar Bellweather,"Crime TV Shows, TV Dramas","Freja Holt, Sven Aldous",Norway,TV-MA,8.0/10,TV Show
+s13,The Glacier Witness,A detective protects the only witness of a murder on a remote glacier.,Oskar Bellweather,"Crime Movies, Thrillers","Freja Holt, Anders Moe",Norway,TV-MA,7.3/10,Movie
+s14,Silent Fjord,A missing fisherman reveals the secrets of an isolated village.,Oskar Bellweather,"Crime TV Shows, International TV Shows","Anders Moe, Freja Holt",Norway,TV-14,7.7/10,TV Show
+s15,Midnight Ledger,An accountant discovers that a crime family is paying her salary.,Oskar Bellweather,"Crime Movies, Dramas","Lena Okoro, Anders Moe",United States,R,7.0/10,Movie
+s16,La Casa del Río,Three sisters return to their childhood home and face a family secret.,Inés Calavera,"Dramas, International Movies","Lucía Armenta, Paz Olmedo",Colombia,TV-14,7.5/10,Movie
+s17,Café Amargo,Two families fight over a coffee farm in the Andes.,Inés Calavera,"TV Dramas, International TV Shows","Paz Olmedo, Julián Serrat",Colombia,TV-14,7.9/10,TV Show
+s18,El Último Bolero,An aging singer prepares his farewell concert with his estranged son.,Inés Calavera,"Dramas, Music & Musicals","Julián Serrat, Lucía Armenta","Colombia, Mexico",TV-PG,7.4/10,Movie
+s19,Baile de Medianoche,A dancer leads a double life in the clubs of the city.,Inés Calavera,"Dramas, Music & Musicals",Lucía Armenta,Mexico,TV-MA,6.7/10,Movie
+s20,Pip and the Paper Dragon,A shy boy befriends a dragon made of paper.,June Hartsook,Children & Family Movies,"Toby Marsh, Clara Dunmore",United Kingdom,G,7.3/10,Movie
+s21,The Cloud Bakers,Two friends run a bakery that sells magical bread in the sky.,June Hartsook,"Kids' TV, TV Comedies","Clara Dunmore, Benji Rowe",United Kingdom,TV-Y7,7.1/10,TV Show
+s22,Dragon School Dropouts,Young dragons who failed flying school save their town.,June Hartsook,"Children & Family Movies, Comedies","Toby Marsh, Benji Rowe",Canada,PG,6.6/10,Movie
+s23,Deep Blue Archive,Scientists follow whales through the changing oceans.,,Documentaries,,,TV-G,8.3/10,Movie
+s24,Voices of the Reef,Divers document the fight to save a coral reef.,,Documentaries,,Australia,TV-G,8.0/10,Movie

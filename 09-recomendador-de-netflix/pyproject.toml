@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recomendador-netflix"
+version = "1.0.0"
+description = "Recomienda películas y series parecidas a una que te gustó"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "nltk>=3.9",
+    "numpy>=1.26",
+    "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2", "ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+recomendador-netflix = "recomendador.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+recomendador = ["*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 90
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+files = ["src"]
+strict = true
+
+[[tool.mypy.overrides]]
+module = ["nltk.*", "pandas.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
