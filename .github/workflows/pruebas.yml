@@ -6,14 +6,28 @@ permissions:
   contents: read
 
 jobs:
-  articulo-a-voz:
+  buscar:
+    name: Buscar proyectos
+    runs-on: ubuntu-latest
+    outputs:
+      proyectos: ${{ steps.lista.outputs.proyectos }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: lista
+        run: echo "proyectos=$(ls -d */pyproject.toml | xargs -n1 dirname | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+
+  pruebas:
+    name: ${{ matrix.proyecto }} (Python ${{ matrix.python-version }})
+    needs: buscar
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
+        proyecto: ${{ fromJSON(needs.buscar.outputs.proyectos) }}
         python-version: ["3.11", "3.13"]
     defaults:
       run:
-        working-directory: 01-articulo-a-voz
+        working-directory: ${{ matrix.proyecto }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
